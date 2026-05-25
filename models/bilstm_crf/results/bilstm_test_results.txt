@@ -1,0 +1,17 @@
+Evaluation results on the test set for: BiLSTM-CRF model
+
+Loss: 1.1958
+Entity f1score: 0.8896
+Accuracy: 98.13%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         LOC       0.93      0.93      0.93      1837
+        MISC       0.79      0.83      0.81       922
+         ORG       0.82      0.83      0.82      1341
+         PER       0.95      0.94      0.94      1842
+
+   micro avg       0.89      0.89      0.89      5942
+   macro avg       0.87      0.88      0.88      5942
+weighted avg       0.89      0.89      0.89      5942

@@ -1,0 +1,17 @@
+Evaluation results on the test set for: BERT model
+
+Loss: 0.0902
+Entity f1score: 0.9096
+Accuracy: 98.18%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         LOC       0.94      0.92      0.93      1668
+        MISC       0.75      0.82      0.78       702
+         ORG       0.87      0.91      0.89      1661
+         PER       0.97      0.96      0.96      1617
+
+   micro avg       0.90      0.92      0.91      5648
+   macro avg       0.88      0.90      0.89      5648
+weighted avg       0.90      0.92      0.91      5648
